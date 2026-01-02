@@ -1,0 +1,116 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 120%;
+    margin: 0;
+    background-color: seashell;
+}
+
+header {
+  background-color: #f5f0e6;
+  text-align: center;
+  padding: 15px 0;
+}
+
+nav {
+  display: inline-block;
+  width: 80%;
+  background-color: orange;
+  text-align: left;
+  padding: 5px;
+}
+
+nav a {
+  text-decoration: none;
+  color: darkmagenta;
+  font-weight: bold;
+  margin: 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+nav img {
+  width: 10%;
+}
+
+main {
+  background-color: #e6aae4;
+  padding: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+main img {
+  max-width: 400px;
+  margin: 10px;
+  border-radius: 0;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+ 
+.left, .right {
+  width: 45%;
+  padding: 10px;
+  font-size: 18px;
+  text-align: left;
+}
+ 
+
+footer {
+  background-color: rgb(151, 134, 237);
+  color: black;
+  padding: 15px;
+  font-size: 16px;
+}
+
+h1 {
+  text-align: center;
+  color: deeppink;
+  font-family: "Trebuchet MS", sans-serif;
+  font-weight: 800;
+  padding: 10px 0;
+}
+
+p {
+  line-height: 20px
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 40% 40%;
+  justify-content: center;
+  align-items: start;
+  gap: 20px;
+}
+.grid img {
+  width: 100%;
+}
+
+ul{
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+/* li {
+  display: inline-block;
+  width: auto;
+  margin: 0 5px;
+} */
+.spring-header {
+  display: flex;
+  justify-content: center;  
+  gap: 15px;           
+}
+
+.spring-header h1 {
+  margin: 0;  
+}
